@@ -1,0 +1,68 @@
+import '../Classes/clinic_service.dart';
+
+/// الخدمات الأولية: تنزل في جدول services أول ما تتنشأ القاعدة (أو تترقى).
+/// بعدها الأدمن يضيف ويعدل ويحذف من التطبيق.
+const List<ClinicService> seedServices = [
+  ClinicService(
+    name: 'Teeth Whitening',
+    category: 'Cosmetic',
+    description: 'Professional laser whitening for a brighter smile',
+    rating: 4.9,
+    reviewCount: 124,
+    durationMins: 45,
+    price: 250,
+    image: 'assets/images/TeethWhitening.jpg',
+  ),
+  ClinicService(
+    name: 'Dental Cleaning & Scaling',
+    category: 'Preventive',
+    description: 'Plaque removal, tartar scaling & teeth polishing',
+    rating: 4.8,
+    reviewCount: 89,
+    durationMins: 30,
+    price: 80,
+    image: 'assets/images/TeethClean.jpg',
+  ),
+  ClinicService(
+    name: 'Dental Implants',
+    category: 'Restorative',
+    description: 'Permanent, natural-looking tooth replacement',
+    rating: 4.9,
+    reviewCount: 42,
+    durationMins: 60,
+    price: 1200,
+    pricePrefix: 'From ',
+    image: 'assets/images/tdg-philippines-uTUsnv_UCSQ-unsplash.jpg',
+  ),
+  ClinicService(
+    name: 'Metal & Ceramic Braces',
+    category: 'Orthodontics',
+    description: 'Custom alignment treatments for kids & adults',
+    rating: 4.7,
+    reviewCount: 56,
+    durationMins: 45,
+    price: 0,
+    priceNote: 'Consultation Free',
+    image: 'assets/images/pexels-cedric-fauntleroy-4269700.jpg',
+  ),
+  ClinicService(
+    name: 'Kids Dental Care',
+    category: 'Pediatric',
+    description: 'Gentle checkups and cavity prevention for children',
+    rating: 4.8,
+    reviewCount: 67,
+    durationMins: 30,
+    price: 60,
+    image: 'assets/images/pexels-theplanetx-8224633.jpg',
+  ),
+  ClinicService(
+    name: 'Root Canal Treatment',
+    category: 'Restorative',
+    description: 'Pain-free treatment to save an infected tooth',
+    rating: 4.6,
+    reviewCount: 38,
+    durationMins: 75,
+    price: 350,
+    image: 'assets/images/Teethcheckup.jpg',
+  ),
+];
